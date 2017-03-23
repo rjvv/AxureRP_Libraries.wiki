@@ -1,6 +1,4 @@
-Welcome to the AxureRP_Libraries wiki!
-
-AxureRP_Libraries is a collection of free-to-use Axure libraries.
+### AxureRP_Libraries is a collection of free-to-use Axure libraries.
 Browser the entire library [here](https://github.com/rjvv/AxureRP_Libraries)!
 
 
